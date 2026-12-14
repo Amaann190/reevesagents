@@ -334,7 +334,7 @@ If ReevesAgents is useful to you, a ⭐ helps other people find it.
 
 ## License
 
-[Apache-2.0](LICENSE). ReevesAgents is built by Mert Kaya at Eschatia Labs, an independent, non-profit, international open-source AI research lab. Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
+[Apache-2.0](LICENSE). ReevesAgents is built by Mert Kaya at Eschatia Labs, an independent, non-profit, international open-source AI research lab based in Türkiye. Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 **More from [Mert Kaya](https://mertkayacs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-repo&utm_content=more-from) and [Eschatia Labs](https://eschatialabs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-repo&utm_content=more-from):** [Deixis](https://github.com/EschatiaLabs/Deixis), [xdfdet](https://github.com/mertkayacs/xdfdet), [postkitty](https://github.com/mertkayacs/postkitty), [Ultra Mod](https://github.com/mertkayacs/ultramod), [JevAlt](https://github.com/mertkayacs/jevalt).
 
