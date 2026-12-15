@@ -1,5 +1,7 @@
 # reevesagents-win
 
+> Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**.
+
 MCP-only, ConPTY-driven agent control for **native Windows**. It lets one AI CLI (Claude Code, Codex, Kimi, Qwen, Hermes, Grok Build) spawn and drive other AI CLIs over MCP, with no tmux and no WSL.
 
 It is the native-Windows sibling of [`reevesagents`](https://www.npmjs.com/package/reevesagents), the tmux-based manager for macOS, Linux, and WSL. Same idea, Windows-native runtime: each agent runs as a provider CLI in its own ConPTY pseudo-console, hosted by the MCP server for the session.
