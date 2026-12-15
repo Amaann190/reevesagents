@@ -71,13 +71,7 @@ adjunta.
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Un panel principal con marco dorado unido por finos hilos de oro a ocho paneles de cristal iluminados, uno por cada herramienta del run">
 
-## Patrocinadores
-
-¿Quieres apoyarnos? Para patrocinios: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
-
-Necesitamos tu apoyo para compartir este trabajo con el mundo.
-
-<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-es.svg" alt="Tu logo aquí" width="240" height="80"></a>
+> ¿Quieres apoyarnos? Para patrocinios: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
 
 ## Inicio rápido
 
@@ -410,7 +404,6 @@ repositorio.
 - Issues: https://github.com/EschatiaLabs/reevesagents/issues
 - Registro de cambios: [CHANGELOG.md](../../CHANGELOG.md)
 - Licencia: [Apache-2.0](../../LICENSE)
-
 
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Un proyecto de [Eschatia Labs](https://eschatialabs.com) creado por [Mert Kaya](https://mertkayacs.com).
 

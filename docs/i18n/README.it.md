@@ -71,13 +71,7 @@ file JSON sotto `~/.reeves` e resta attivo solo mentre lo usi tu o una CLI colle
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Un pannello guida con cornice dorata collegato da sottili fili d'oro a otto pannelli di vetro illuminati, uno per ogni strumento del run">
 
-## Sponsor
-
-Vuoi sostenerci? Per sponsorizzazioni: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
-
-Abbiamo bisogno del tuo sostegno per condividere questo lavoro con il mondo.
-
-<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-it.svg" alt="Il tuo logo qui" width="240" height="80"></a>
+> Vuoi sostenerci? Per sponsorizzazioni: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
 
 ## Avvio rapido
 
@@ -405,7 +399,6 @@ pnpm, TypeScript, tsup, Vitest ed ESLint dal repository.
 - Issue: https://github.com/EschatiaLabs/reevesagents/issues
 - Changelog: [CHANGELOG.md](../../CHANGELOG.md)
 - Licenza: [Apache-2.0](../../LICENSE)
-
 
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Un progetto [Eschatia Labs](https://eschatialabs.com) di [Mert Kaya](https://mertkayacs.com).
 

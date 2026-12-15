@@ -72,13 +72,7 @@ GitHub Copilot CLI, Cursor CLI, Rovo Dev CLI и CLI других провайд�
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Ведущая панель в золотой рамке, соединённая тонкими золотыми нитями с восемью светящимися стеклянными панелями, по одной на каждый инструмент запуска">
 
-## Спонсоры
-
-Хотите нас поддержать? По вопросам спонсорства: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
-
-Нам нужна ваша поддержка, чтобы делиться этой работой с миром.
-
-<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-ru.svg" alt="Здесь может быть ваш логотип" width="240" height="80"></a>
+> Хотите нас поддержать? По вопросам спонсорства: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
 
 ## Быстрый старт
 
@@ -410,7 +404,6 @@ URL.
 - Issues: https://github.com/EschatiaLabs/reevesagents/issues
 - Список изменений: [CHANGELOG.md](../../CHANGELOG.md)
 - Лицензия: [Apache-2.0](../../LICENSE)
-
 
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Проект [Eschatia Labs](https://eschatialabs.com), автор [Mert Kaya](https://mertkayacs.com).
 
