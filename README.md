@@ -47,6 +47,14 @@ ReevesAgents is a free, open-source workspace for AI coding agents. It runs Clau
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why ReevesAgents
 
 You already use these CLIs, and you are already signed in to them. ReevesAgents runs them as a team on your machine and leaves every login where it was.
@@ -340,3 +348,7 @@ If ReevesAgents is useful to you, a ⭐ helps other people find it.
 **More from [Mert Kaya](https://mertkayacs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-repo&utm_content=more-from) and [Eschatia Labs](https://eschatialabs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-repo&utm_content=more-from):** [Deixis](https://github.com/EschatiaLabs/Deixis), [xdfdet](https://github.com/mertkayacs/xdfdet), [postkitty](https://github.com/mertkayacs/postkitty), [Ultra Mod](https://github.com/mertkayacs/ultramod), [JevAlt](https://github.com/mertkayacs/jevalt).
 
 [![views](https://hits.sh/github.com/EschatiaLabs/reevesagents.svg?view=today-total&style=flat-square&label=views&color=006D77&labelColor=1A202C)](https://reevesagents.mertkayacs.com/?utm_source=github&utm_medium=readme&utm_campaign=reevesagents-repo&utm_content=views-badge)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents) and see your company or product here.</sub>

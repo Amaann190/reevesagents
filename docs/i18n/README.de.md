@@ -71,6 +71,14 @@ angehängte CLI es nutzt.
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Eine goldgerahmte Leitscheibe, über feine Goldfäden mit acht leuchtenden Glasscheiben verbunden, eine für jedes Tool im Run">
 
+## Sponsoren
+
+Sie möchten uns unterstützen? Sponsoring-Anfragen an: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
+Wir brauchen Ihre Unterstützung, um diese Arbeit mit der Welt zu teilen.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-de.svg" alt="Ihr Logo hier" width="240" height="80"></a>
+
 ## Schnellstart
 
 ```sh
@@ -405,3 +413,7 @@ arbeiten im Repository mit pnpm, TypeScript, tsup, Vitest und ESLint.
 
 
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Ein Projekt von [Eschatia Labs](https://eschatialabs.com), entwickelt von [Mert Kaya](https://mertkayacs.com).
+
+---
+
+<sub>Gefällt Ihnen dieses Projekt? [Werden Sie Sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents) und zeigen Sie hier Ihr Unternehmen oder Produkt.</sub>

@@ -72,6 +72,14 @@ onu kullanırken çalışır.
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Altın çerçeveli lider panel, ince altın tellerle sekiz parlayan cam panele bağlı; run'daki her araç için bir panel">
 
+## Sponsorlar
+
+Bize destek olmak ister misiniz? Sponsorluk için: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
+Bu çalışmayı dünyayla paylaşabilmek için desteğinize ihtiyacımız var.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-tr.svg" alt="Logonuz burada" width="240" height="80"></a>
+
 ## Hızlı Başlangıç
 
 ```sh
@@ -402,3 +410,7 @@ depodaki pnpm, TypeScript, tsup, Vitest ve ESLint kurulumunu kullanır.
 
 
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>[Mert Kaya](https://mertkayacs.com) tarafından geliştirilen bir [Eschatia Labs](https://eschatialabs.com) projesi.
+
+---
+
+<sub>Bu projeyi beğendiniz mi? [Sponsor olun](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents), şirketiniz ya da ürününüz burada yer alsın.</sub>

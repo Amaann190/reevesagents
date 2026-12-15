@@ -72,6 +72,14 @@ MCP الاختياري الخاص به حتى يتمكن وكيل واحد من 
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="لوحة قائدة بإطار ذهبي تتصل بخيوط ذهبية رفيعة بثماني لوحات زجاجية مضيئة، لوحة لكل أداة في التشغيلة">
 
+## الرعاة
+
+هل تريد دعمنا؟ لاستفسارات الرعاية: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
+نحتاج إلى دعمك لنشارك هذا العمل مع العالم.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-ar.svg" alt="شعارك هنا" width="240" height="80"></a>
+
 ## البداية السريعة
 
 ```sh
@@ -397,3 +405,7 @@ ssh -L 8080:127.0.0.1:8080 user@host
 
 
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>مشروع من [Eschatia Labs](https://eschatialabs.com) من تطوير [Mert Kaya](https://mertkayacs.com).
+
+---
+
+<sub>هل أعجبك هذا المشروع؟ [كن راعيًا](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents) واعرض شركتك أو منتجك هنا.</sub>
