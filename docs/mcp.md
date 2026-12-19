@@ -333,4 +333,4 @@ ReevesAgents keeps the safety boundary simple:
 - `stop`, `kill`, and delete tools act only on ReevesAgents run records and tmux
   targets tracked in local state.
 
-For the main user flow, see [Agent control](https://reevesagents.mertkayacs.com/docs/#agent-control) in the online user guide.
+For the main user flow, see [Agent control](https://reevesagents.com/docs/#agent-control) in the online user guide.

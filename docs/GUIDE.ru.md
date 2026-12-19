@@ -4,7 +4,7 @@
 
 Это руководство доводит вас от свежей установки до момента, когда один агент
 уже ведёт остальных за вас. А когда понадобится каждая команда и каждый флаг,
-всё это лежит в [онлайн-документации](https://reevesagents.mertkayacs.com/ru/docs/).
+всё это лежит в [онлайн-документации](https://reevesagents.com/ru/docs/).
 
 ## Что такое ReevesAgents
 
@@ -54,7 +54,7 @@
 - Проверьте машину: `reevesagents doctor` (проверяет Node, tmux, папку состояния
   и то, какие провайдерские CLI ему видны).
 - Запустите: `reevesagents`
-- Предпочитаете npm, Yarn, Bun или npx? См. [Установка](https://reevesagents.mertkayacs.com/ru/docs/#install)
+- Предпочитаете npm, Yarn, Bun или npx? См. [Установка](https://reevesagents.com/ru/docs/#install)
   в онлайн-документации.
 
 ## Первый запуск
@@ -174,12 +174,12 @@ reevesagents add codex:worker
 - **Порт уже занят:** ничего не сломалось, `reevesagents web` просто берёт
   следующий свободный порт и печатает URL. Передайте `--port <n>`, если вам
   важен конкретный.
-- Подробнее в разделе [Устранение неполадок](https://reevesagents.mertkayacs.com/ru/docs/#troubleshooting).
+- Подробнее в разделе [Устранение неполадок](https://reevesagents.com/ru/docs/#troubleshooting).
 
 ## Что дальше
 
 - [Главная страница документации](README.md): полный указатель документации.
-- [Команды](https://reevesagents.mertkayacs.com/ru/docs/#commands): каждая подкоманда и каждый флаг.
-- [Agent control](https://reevesagents.mertkayacs.com/ru/docs/#agent-control): полная модель явного включения.
-- [Конфигурация](https://reevesagents.mertkayacs.com/ru/docs/#configuration): что лежит под `~/.reeves`.
+- [Команды](https://reevesagents.com/ru/docs/#commands): каждая подкоманда и каждый флаг.
+- [Agent control](https://reevesagents.com/ru/docs/#agent-control): полная модель явного включения.
+- [Конфигурация](https://reevesagents.com/ru/docs/#configuration): что лежит под `~/.reeves`.
 - [docs/mcp.md](mcp.md): дизайн Agent control и список инструментов.

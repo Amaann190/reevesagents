@@ -164,6 +164,6 @@ reevesagents stop <run-id> --yes
 
 ## المزيد
 
-- [دليل المستخدم](https://reevesagents.mertkayacs.com/ar/docs/): كل الأوامر والأعلام ومفاتيح الإعدادات.
+- [دليل المستخدم](https://reevesagents.com/ar/docs/): كل الأوامر والأعلام ومفاتيح الإعدادات.
 - [docs/GUIDE.md](docs/GUIDE.md): دليل المستخدم خطوة بخطوة.
 - [docs/mcp.md](docs/mcp.md): تصميم Agent control MCP وقائمة الأدوات.

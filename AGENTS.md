@@ -208,6 +208,6 @@ Don't:
 
 ## More
 
-- [User guide](https://reevesagents.mertkayacs.com/docs/): every command, flag and config key.
+- [User guide](https://reevesagents.com/docs/): every command, flag and config key.
 - [docs/GUIDE.md](docs/GUIDE.md): step-by-step user guide.
 - [docs/mcp.md](docs/mcp.md): the agent-control MCP design and tool list.

@@ -232,7 +232,7 @@ Não fazer:
 
 ## Mais
 
-- [Guia do utilizador](https://reevesagents.mertkayacs.com/pt/docs/): todos os comandos, flags e chaves de configuração.
+- [Guia do utilizador](https://reevesagents.com/pt/docs/): todos os comandos, flags e chaves de configuração.
 - [docs/GUIDE.md](docs/GUIDE.md): guia do utilizador passo a passo.
 - [docs/mcp.md](docs/mcp.md): o design do MCP de controlo de agentes e a lista
   de ferramentas.

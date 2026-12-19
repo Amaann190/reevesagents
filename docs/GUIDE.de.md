@@ -4,7 +4,7 @@
 
 Dieses Handbuch bringt dich von der frischen Installation bis zu dem Punkt, an dem ein
 Agent die anderen für dich betreibt. Und wenn du stattdessen jeden Befehl mit jeder
-Option brauchst: Das steht im [Online-Handbuch](https://reevesagents.mertkayacs.com/de/docs/).
+Option brauchst: Das steht im [Online-Handbuch](https://reevesagents.com/de/docs/).
 
 ## Was ReevesAgents ist
 
@@ -56,7 +56,7 @@ Option brauchst: Das steht im [Online-Handbuch](https://reevesagents.mertkayacs.
 - Prüfe deine Maschine: `reevesagents doctor` (prüft Node, tmux, den State-Ordner
   und welche Provider-CLIs sichtbar sind).
 - Starte es: `reevesagents`
-- Lieber npm, Yarn, Bun oder npx? Siehe [Installation](https://reevesagents.mertkayacs.com/de/docs/#install)
+- Lieber npm, Yarn, Bun oder npx? Siehe [Installation](https://reevesagents.com/de/docs/#install)
   im Online-Handbuch.
 
 ## Dein erster Durchlauf
@@ -170,12 +170,12 @@ sie.
 - **Port bereits in Benutzung:** Da ist nichts kaputt. `reevesagents web` nimmt einfach
   den nächsten freien Port und gibt die URL aus. Übergib `--port <n>`, wenn dir der
   Port nicht egal ist.
-- Mehr Details unter [Fehlerbehebung](https://reevesagents.mertkayacs.com/de/docs/#troubleshooting).
+- Mehr Details unter [Fehlerbehebung](https://reevesagents.com/de/docs/#troubleshooting).
 
 ## Wie es weitergeht
 
 - [Doku-Übersicht](README.md): der vollständige Dokumentationsindex.
-- [Befehle](https://reevesagents.mertkayacs.com/de/docs/#commands): jeder Subcommand mit allen Flags.
-- [Agent-Control](https://reevesagents.mertkayacs.com/de/docs/#agent-control): das vollständige Opt-in-Modell.
-- [Konfiguration](https://reevesagents.mertkayacs.com/de/docs/#configuration): was unter `~/.reeves` liegt.
+- [Befehle](https://reevesagents.com/de/docs/#commands): jeder Subcommand mit allen Flags.
+- [Agent-Control](https://reevesagents.com/de/docs/#agent-control): das vollständige Opt-in-Modell.
+- [Konfiguration](https://reevesagents.com/de/docs/#configuration): was unter `~/.reeves` liegt.
 - [docs/mcp.md](mcp.md): das Agent-Control-Design und die Tool-Liste.
