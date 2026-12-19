@@ -2,7 +2,7 @@
   "name": "reevesagents",
   "version": "2.9.0",
   "description": "Local tmux-first workspace manager for AI CLI agents",
-  "mcpName": "io.github.mertkayacs/reevesagents",
+  "mcpName": "io.github.EschatiaLabs/reevesagents",
   "type": "module",
   "packageManager": "pnpm@10.34.9",
   "bin": {
