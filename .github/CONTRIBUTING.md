@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for working on ReevesAgents. Keep changes small, testable, and easy to review.
+Thanks for working on ReevesAgents. Pull requests of any size are welcome, from a one-line fix to a whole feature. Keep them tested and easy to review.
 
 ## Find something to work on
 
@@ -78,8 +78,8 @@ Keep generated build output, private notes, local screenshots, and debugging art
 **Pace**
 
 - We publish a release every two weeks. Small fixes can ship in between.
-- Keep pull requests short: one fix or one small feature each. If a pull request mixes unrelated changes, I will ask you to split it.
-- Simple fixes are welcome without an issue. For anything bigger, open an issue first and wait for a go before you write code.
+- Big pull requests are welcome, including a complete feature with its tests and docs. Keep unrelated changes in separate pull requests, so one open question doesn't hold up the rest.
+- Simple fixes are welcome without an issue. For a big feature, a short issue first helps us agree on the approach before you put in the hours.
 
 **Safety**
 
