@@ -19,6 +19,8 @@
   <img alt="Node.js 22.12 or newer and tmux" src="https://img.shields.io/badge/Node.js%2022.12%2B%20and%20tmux-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
   <img alt="27 supported coding CLIs" src="https://img.shields.io/badge/CLIs-27%20supported-1A202C?style=flat-square">
   <a href="https://github.com/EschatiaLabs/reevesagents"><img alt="GitHub stars" src="https://img.shields.io/github/stars/EschatiaLabs/reevesagents?style=flat-square&logo=github&color=8A6D3B"></a>
+  <a href="https://github.com/EschatiaLabs/reevesagents/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22"><img alt="Good first issues" src="https://img.shields.io/github/issues/EschatiaLabs/reevesagents/good%20first%20issue?style=flat-square&label=good%20first%20issues&color=006D77"></a>
+  <a href="https://github.com/EschatiaLabs/reevesagents/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22"><img alt="Help wanted issues" src="https://img.shields.io/github/issues/EschatiaLabs/reevesagents/help%20wanted?style=flat-square&label=help%20wanted&color=1A202C"></a>
   <a href="https://www.npmjs.com/package/reevesagents"><img alt="ReevesAgents downloads on npm" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmertkayacs%2Fmertkayacs%2Fdata%2Ftotals.json&query=%24.projects.reevesagents.byPlatform.npm&label=downloads&style=flat-square&color=8A6D3B&logo=npm&logoColor=white"></a>
   <a href="https://glama.ai/mcp/servers/mertkayacs/reevesagents"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-1A202C?style=flat-square"></a>
 </p>
@@ -327,9 +329,9 @@ pnpm verify
 
 ## Contributing and security
 
-Issues and pull requests are welcome. See [CONTRIBUTING.md](.github/CONTRIBUTING.md). Report vulnerabilities privately as described in [SECURITY.md](.github/SECURITY.md).
+Issues and pull requests of any size are welcome, from a one-line fix to a new provider or a whole feature. See [CONTRIBUTING.md](.github/CONTRIBUTING.md). Report vulnerabilities privately as described in [SECURITY.md](.github/SECURITY.md).
 
-New here? Pick an issue labelled [good first issue](https://github.com/EschatiaLabs/reevesagents/labels/good%20first%20issue) or [help wanted](https://github.com/EschatiaLabs/reevesagents/labels/help%20wanted) and read [CONTRIBUTING.md](.github/CONTRIBUTING.md) first.
+New here? Pick an issue labelled [good first issue](https://github.com/EschatiaLabs/reevesagents/labels/good%20first%20issue) or [help wanted](https://github.com/EschatiaLabs/reevesagents/labels/help%20wanted) and read [CONTRIBUTING.md](.github/CONTRIBUTING.md) first. There is open work in TypeScript, the TUI, the web UI, Windows support and provider integrations.
 
 To take an issue, comment `/claim` on it. The first claim gets it, you can hold two assigned issues at a time across all of our projects, and you have 48 hours to open a pull request (a draft is fine) before the issue goes back to the pool. Comment `/unclaim` if you can't finish it.
 
