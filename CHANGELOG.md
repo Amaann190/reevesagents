@@ -1,5 +1,35 @@
 # Changelog
 
+## [2.12.0](https://github.com/EschatiaLabs/reevesagents/compare/v2.11.0...v2.12.0) (2026-12-23)
+
+
+### Features
+
+* **cli:** add --json output to delete, delete-run, delete-history, and delete-preset ([#614](https://github.com/EschatiaLabs/reevesagents/issues/614)) ([473b709](https://github.com/EschatiaLabs/reevesagents/commit/473b7097b4df5918a27d17c5320a04019ec7fd26))
+* **cli:** add --json to native Windows attach and detach ([#667](https://github.com/EschatiaLabs/reevesagents/issues/667)) ([997bac4](https://github.com/EschatiaLabs/reevesagents/commit/997bac43fd60792356ff5da7cb40b7810ffb667d)), closes [#636](https://github.com/EschatiaLabs/reevesagents/issues/636)
+* **cli:** add --kind and --severity filters to notifications list ([#638](https://github.com/EschatiaLabs/reevesagents/issues/638)) ([69c495d](https://github.com/EschatiaLabs/reevesagents/commit/69c495dc45e91e5f1155b156f2f40b93fa057302))
+* **cli:** filter approvals by risk ([#622](https://github.com/EschatiaLabs/reevesagents/issues/622)) ([#628](https://github.com/EschatiaLabs/reevesagents/issues/628)) ([df2e3e2](https://github.com/EschatiaLabs/reevesagents/commit/df2e3e2ad4205eccc08c0b2e835dd77818e40fe2))
+* **cli:** parse quoted groups in extra launch flags ([#664](https://github.com/EschatiaLabs/reevesagents/issues/664)) ([bebfbca](https://github.com/EschatiaLabs/reevesagents/commit/bebfbcac52019417adf5cc0fa0094f978fc5a266))
+* **flow:** hold automated Codex dispatches at a usage reserve ([#569](https://github.com/EschatiaLabs/reevesagents/issues/569)) ([e23d6a9](https://github.com/EschatiaLabs/reevesagents/commit/e23d6a94c33f1dd1489d3296af13ddc6e57df6a1))
+* **winmux:** show the window list while attached ([#656](https://github.com/EschatiaLabs/reevesagents/issues/656)) ([95a4d79](https://github.com/EschatiaLabs/reevesagents/commit/95a4d79074b1e93544944a01ca2ec79ce44375d6))
+
+
+### Bug Fixes
+
+* **cli:** accept unique run id prefixes in delete-run ([#613](https://github.com/EschatiaLabs/reevesagents/issues/613)) ([173068c](https://github.com/EschatiaLabs/reevesagents/commit/173068c196d0ee2814ee55f6a2b98235be0feaca))
+* **cli:** handle flow incident command errors as normal CLI failures ([#678](https://github.com/EschatiaLabs/reevesagents/issues/678)) ([65898d2](https://github.com/EschatiaLabs/reevesagents/commit/65898d2655ea70cd0de6f786e011f2a8d2bb3d0f))
+* **cli:** set exit code 1 before JSON return in skills install and remove ([#679](https://github.com/EschatiaLabs/reevesagents/issues/679)) ([8220c04](https://github.com/EschatiaLabs/reevesagents/commit/8220c04d60c31b69861a5b5ab56c874a00727d43))
+* **core:** warn once when an existing config file is ignored ([#633](https://github.com/EschatiaLabs/reevesagents/issues/633)) ([#639](https://github.com/EschatiaLabs/reevesagents/issues/639)) ([62b1004](https://github.com/EschatiaLabs/reevesagents/commit/62b10049e9626a74aa57df112d69e20f6e18bee2))
+* **flow:** accept plan filenames starting with two dots ([#651](https://github.com/EschatiaLabs/reevesagents/issues/651)) ([b831f2e](https://github.com/EschatiaLabs/reevesagents/commit/b831f2ec41e150e5524bdbe2262f88a798fb66d8))
+* **i18n:** translate fixed failure messages in the TUI and Web UI ([#616](https://github.com/EschatiaLabs/reevesagents/issues/616)) ([c5bec9a](https://github.com/EschatiaLabs/reevesagents/commit/c5bec9a4ce78103718c564113fd52b066893774c))
+* restore git index when plan mark commit fails ([#652](https://github.com/EschatiaLabs/reevesagents/issues/652)) ([b50e5f9](https://github.com/EschatiaLabs/reevesagents/commit/b50e5f9e1e594543c96edae71871f8afdac91979))
+* roll back failed multi-agent additions ([#654](https://github.com/EschatiaLabs/reevesagents/issues/654)) ([cc02806](https://github.com/EschatiaLabs/reevesagents/commit/cc02806f235e1d62263ab5f368feb9b21915c451))
+* **tui:** complete the Reference pages and commands ([#604](https://github.com/EschatiaLabs/reevesagents/issues/604)) ([bad2609](https://github.com/EschatiaLabs/reevesagents/commit/bad26097308f53d222981f81ed56973bbff982e5))
+* **tui:** localize agent counts in Run and Presets ([#603](https://github.com/EschatiaLabs/reevesagents/issues/603)) ([3d02480](https://github.com/EschatiaLabs/reevesagents/commit/3d02480526f2a1186a2d1896cd5d04c660774b58))
+* **tui:** refresh agent state on open detail screens ([#640](https://github.com/EschatiaLabs/reevesagents/issues/640)) ([b5a894a](https://github.com/EschatiaLabs/reevesagents/commit/b5a894a0930406c8d4d0f1a16c6c6b9215f046cf)), closes [#634](https://github.com/EschatiaLabs/reevesagents/issues/634)
+* **tui:** use winmux wording on native Windows ([#653](https://github.com/EschatiaLabs/reevesagents/issues/653)) ([e19b4fe](https://github.com/EschatiaLabs/reevesagents/commit/e19b4fe496bf5dd82857a1d836c955e9927bf7a7))
+* **win:** exit nonzero when attach and setup find no host CLI ([#630](https://github.com/EschatiaLabs/reevesagents/issues/630)) ([c5462c3](https://github.com/EschatiaLabs/reevesagents/commit/c5462c372943287af89f513eb894b6bb0e87b854))
+
 ## [2.11.0](https://github.com/EschatiaLabs/reevesagents/compare/v2.10.0...v2.11.0) (2026-12-22)
 
 
